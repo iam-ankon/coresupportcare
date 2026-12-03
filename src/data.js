@@ -112,11 +112,11 @@ export const NSW_SUBURBS = [
 ];
 
 export const MILESTONES = [
-  { year: "2018", title: "Doors open in Bankstown", desc: "Core Support Care launches with a single mission: honest, person-centred NDIS support for Greater Sydney." },
-  { year: "2020", title: "Day Programs go weekly", desc: "Demand for community access grows fast — regular Day Programs launch across Bankstown and Liverpool." },
-  { year: "2021", title: "First SIL homes open", desc: "Our first Supported Independent Living homes welcome participants into 24/7 tailored care." },
-  { year: "2025", title: "10 suburbs, one team", desc: "Day Programs, SIL, Respite and Homecare now run across ten Greater Sydney suburbs." },
-  { year: "2026", title: "900+ families and counting", desc: "Today, Core supports hundreds of participants and families with the same honesty we started with." },
+  { label: "Combined Experience", title: "Decades of disability sector expertise", desc: "Brought together seasoned leaders and support professionals with decades of combined experience delivering reliable, person-centred NDIS care." },
+  { label: "Strong Core", title: "Building our core on honesty and quality", desc: "Established rigorous compliance, safety standards, and genuine communication so every support operates from a rock-solid foundation." },
+  { label: "Growing Reach", title: "Scaling thoughtful support across Greater Sydney", desc: "Expanding our footprint across Locations with structured Our Services designed for consistency, reliability, and long-term impact." },
+  { label: "Trusted Partnerships", title: "Developing partnerships with families, participants and businesses", desc: "Working hand in hand with participants, families, support coordinators, and local organisations to create seamless, wrap-around care." },
+  { label: "Moving Forward", title: "Strengthening our core as we grow bigger", desc: "Continuing to invest in experienced staff, trusted community partners, and dependable systems as we expand across the region." },
 ];
 
 export const WHY_CORE = [
@@ -267,6 +267,7 @@ export const RESOURCES = [
 export const SPECIALISED_SERVICES = [
   {
     slug: "accommodation-tenancy",
+    img: REAL_PHOTOS.respiteGardenRoom,
     navLabel: "Accommodation & Tenancy",
     title: "Tenancy & Accommodation",
     intro: "At Core Support Care, we believe everyone deserves a safe, comfortable and supportive place to call home.",
@@ -287,6 +288,7 @@ export const SPECIALISED_SERVICES = [
   },
   {
     slug: "assist-daily-tasks-shared-living",
+    img: REAL_PHOTOS.silHoistBedroom,
     navLabel: "Assist – Daily Tasks/Shared Living",
     title: "Building Everyday Skills & Independence",
     intro: "We provide personalised support to help participants build confidence, develop practical life skills and enjoy greater independence in their everyday lives.",
@@ -308,6 +310,7 @@ export const SPECIALISED_SERVICES = [
   },
   {
     slug: "assist-life-stage-transition",
+    img: REAL_PHOTOS.dayProgramPainting,
     navLabel: "Assist – Life Stage & Transition",
     title: "Supporting You Through Life's Changes with Confidence",
     intro: "Major life changes can bring new opportunities, but they can also create uncertainty and challenges. At Core Support Care, we provide personalised support to help NDIS participants navigate important life transitions while maintaining independence, confidence and control over their future.",
@@ -336,6 +339,7 @@ export const SPECIALISED_SERVICES = [
   },
   {
     slug: "assist-personal-activities",
+    img: REAL_PHOTOS.respiteGardenRoom,
     navLabel: "Assist – Personal Activities",
     title: "Assist Personal Activities",
     intro: "At Core Support Care, we understand that maintaining daily routines is essential for living independently and confidently. Our caring and experienced support team provides personalised assistance with everyday personal activities while respecting your privacy, dignity and individual choices.",
@@ -356,6 +360,7 @@ export const SPECIALISED_SERVICES = [
   },
   {
     slug: "assist-travel-transport",
+    img: REAL_PHOTOS.communityAccessHallway,
     navLabel: "Assist – Travel/Transport",
     title: "Assist Travel & Transport",
     intro: "At Core Support Care, we understand that reliable transport is essential for maintaining independence, staying connected with the community and achieving personal goals. Our Travel & Transport supports help participants access everyday activities, appointments and social opportunities safely and confidently.",
@@ -374,6 +379,7 @@ export const SPECIALISED_SERVICES = [
   },
   {
     slug: "assist-development-life-skills",
+    img: REAL_PHOTOS.dayProgramPainting,
     title: "Assist Development – Life Skills",
     intro: "We help participants build the practical and social skills that grow independence, confidence and community participation.",
     items: [
@@ -392,6 +398,7 @@ export const SPECIALISED_SERVICES = [
   },
   {
     slug: "group-centre-based-activities",
+    img: REAL_PHOTOS.aboutTeamMeeting,
     title: "Group & Centre Based Activities",
     intro: "Structured group activities at our centres build social connection, routine and new skills in a supportive setting.",
     items: [

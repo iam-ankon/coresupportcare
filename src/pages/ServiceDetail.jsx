@@ -19,7 +19,7 @@ export default function ServiceDetail() {
 
   return (
     <>
-      <PageHero eyebrow="Our Services" title={service.title} img={IMG.hero1} color="var(--sky)">
+      <PageHero eyebrow="Our Services" title={service.title} img={service.img || IMG.hero1} color="var(--sky)">
         <p>{service.intro}</p>
       </PageHero>
 
