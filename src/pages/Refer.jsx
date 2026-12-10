@@ -3,6 +3,7 @@ import { Phone, Mail, Send, CheckCircle2 } from "lucide-react";
 import { PageHero, Reveal } from "../components/ui.jsx";
 import { IMG } from "../data.js";
 import { useSEO } from "../hooks/useSEO.js";
+import { sendForm } from "../formspree.js";
 
 const SERVICE_OPTIONS = [
   "Assistance with Self Care",
@@ -35,6 +36,8 @@ const INITIAL_FORM = {
 export default function Refer() {
   const [form, setForm] = useState(INITIAL_FORM);
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
 
   useSEO({
     title: "Refer a Participant",
@@ -49,10 +52,21 @@ export default function Refer() {
       services: f.services.includes(opt) ? f.services.filter((s) => s !== opt) : [...f.services, opt],
     }));
 
-  const onSubmit = (e) => {
+  const onSubmit = async (e) => {
     e.preventDefault();
     if (!form.referrerName || !form.referrerEmail || !form.participantFirstName || !form.participantSurname) return;
-    setSubmitted(true);
+    if (form.consent !== "yes") return setError("We can only accept a referral with consent to share information.");
+    if (form.services.length === 0) return setError("Please select at least one service of interest.");
+    setError("");
+    setSending(true);
+    try {
+      await sendForm({ _subject: "New participant referral", email: form.referrerEmail, ...form, services: form.services.join("; ") });
+      setSubmitted(true);
+    } catch {
+      setError("Sorry, this didn't send. Please try again, call 1800 956 474 or email info@coresupportcare.com.au.");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -159,7 +173,8 @@ export default function Refer() {
 
                 <textarea name="message" placeholder="Your message" rows={4} value={form.message} onChange={onChange} required />
 
-                <button type="submit" className="cdc-btn cdc-btn-pink" style={{ alignSelf: "flex-start" }}>Send Message <Send size={16} /></button>
+                {error && <p role="alert" style={{ color: "#b42318" }}>{error}</p>}
+                <button type="submit" disabled={sending} className="cdc-btn cdc-btn-pink" style={{ alignSelf: "flex-start" }}>{sending ? "Sending…" : "Send Message"} <Send size={16} /></button>
               </form>
             )}
           </Reveal>

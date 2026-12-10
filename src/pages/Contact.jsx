@@ -3,10 +3,13 @@ import { Phone, Mail, MapPin, Send, CheckCircle2 } from "lucide-react";
 import { PageHero, Reveal } from "../components/ui.jsx";
 import { IMG } from "../data.js";
 import { useSEO } from "../hooks/useSEO.js";
+import { sendForm } from "../formspree.js";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", phone: "", message: "" });
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
 
   useSEO({
     title: "Contact Us",
@@ -15,10 +18,19 @@ export default function Contact() {
   });
 
   const onChange = (e) => setForm((f) => ({ ...f, [e.target.name]: e.target.value }));
-  const onSubmit = (e) => {
+  const onSubmit = async (e) => {
     e.preventDefault();
     if (!form.name || !form.email || !form.message) return;
-    setSubmitted(true);
+    setError("");
+    setSending(true);
+    try {
+      await sendForm({ _subject: "New website enquiry", ...form });
+      setSubmitted(true);
+    } catch {
+      setError("Sorry, this didn't send. Please try again, call 1800 956 474 or email info@coresupportcare.com.au.");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -81,7 +93,8 @@ export default function Contact() {
                 <input name="email" type="email" placeholder="Email" value={form.email} onChange={onChange} required />
                 <input name="phone" placeholder="Phone" value={form.phone} onChange={onChange} />
                 <textarea name="message" placeholder="How can we help?" rows={4} value={form.message} onChange={onChange} required />
-                <button type="submit" className="cdc-btn cdc-btn-pink" style={{ alignSelf: "flex-start" }}>Send Enquiry <Send size={16} /></button>
+                {error && <p role="alert" style={{ color: "#b42318" }}>{error}</p>}
+                <button type="submit" disabled={sending} className="cdc-btn cdc-btn-pink" style={{ alignSelf: "flex-start" }}>{sending ? "Sending…" : "Send Enquiry"} <Send size={16} /></button>
               </form>
             )}
           </Reveal>
