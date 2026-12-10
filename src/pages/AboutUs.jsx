@@ -81,9 +81,9 @@ export default function AboutUs() {
 
       <section className="cdc-section">
         <div className="cdc-shell">
-          <Reveal className="cdc-section-head">
+          <Reveal className="cdc-section-head" style={{ maxWidth: 760 }}>
             <span className="cdc-script">Our Journey</span>
-            <h2>Compassionate care, Meaningful Support.<br />Empowering lives</h2>
+            <h2><span style={{ color: "var(--purple)" }}>Compassionate care, Meaningful Support.</span><br /><span style={{ color: "var(--sky)" }}>Empowering lives</span></h2>
             <p>Delivering person-centred support across Greater Sydney from day one</p>
           </Reveal>
           <div className="cdc-timeline">
