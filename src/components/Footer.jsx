@@ -48,8 +48,8 @@ export default function Footer() {
         <div className="cdc-footer-bottom">
           <span>© {new Date().getFullYear()} Core Support Care Pty Ltd. ABN 45 123 456 789.</span>
           <div className="cdc-social">
-            <a href="#" aria-label="Instagram"><Instagram size={13} /></a>
-            <a href="#" aria-label="Facebook"><Facebook size={13} /></a>
+            <a href="https://www.instagram.com/core_support_care/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Instagram size={13} /></a>
+            <a href="https://www.facebook.com/coresupportcare" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Facebook size={13} /></a>
             <a href="#" aria-label="YouTube"><Youtube size={13} /></a>
           </div>
         </div>

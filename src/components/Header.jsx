@@ -147,8 +147,8 @@ export default function Header() {
           </nav>
           <div className="cdc-navbar-right">
             <div className="cdc-social">
-              <a href="#" aria-label="Instagram"><Instagram size={13} /></a>
-              <a href="#" aria-label="Facebook"><Facebook size={13} /></a>
+              <a href="https://www.instagram.com/core_support_care/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Instagram size={13} /></a>
+              <a href="https://www.facebook.com/coresupportcare" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Facebook size={13} /></a>
               <a href="#" aria-label="YouTube"><Youtube size={13} /></a>
             </div>
             <div className="cdc-navbar-sep" />
