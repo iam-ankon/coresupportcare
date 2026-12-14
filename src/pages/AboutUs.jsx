@@ -17,63 +17,35 @@ export default function AboutUs() {
       </PageHero>
 
       <section className="cdc-section">
-        <div className="cdc-shell">
-          <Reveal className="cdc-section-head">
-            <h2>Our Story – Core Support Care</h2>
-          </Reveal>
-          <Reveal style={{ display: "flex", flexDirection: "column", gap: "1rem", maxWidth: 760, margin: "0 auto" }}>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              Every meaningful journey begins with a vision, and ours began with a passion for making a difference in people’s lives.
-            </p>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              Our journey in the care and disability support sector started many years ago, built on a shared vision, strong partnerships and a genuine commitment to helping people live with dignity, independence and choice.
-            </p>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              With determination, experience, resilience and passion that inspired us from the beginning, Core Support Care was born.
-            </p>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              We believe that everyone deserves the opportunity to live a meaningful life, make their own choices and reach their full potential, regardless of their abilities or circumstances.
-            </p>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              At Core Support Care, we are committed to providing compassionate, person-centred support that recognises every individual as unique. We work alongside participants, families and their support networks to understand their needs, respect their choices and develop support that reflects their personal goals and aspirations.
-            </p>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              Our services are designed to promote independence, build confidence, encourage participation and create opportunities for people to enjoy life on their own terms.
-            </p>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              We are more than just a support provider. We are a team driven by compassion, understanding and the belief that even the smallest support can make a meaningful difference.
-            </p>
-            <p style={{ color: "var(--ink-soft)", fontSize: "1.05rem" }}>
-              Our journey has taught us that setbacks do not define us; our determination to keep moving forward does.
-            </p>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="cdc-section">
-        <div className="cdc-shell" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "3rem", alignItems: "center" }}>
+        <div className="cdc-shell cdc-story">
           <Reveal>
             <img src={IMG.aboutStory} alt="Core Support Care participants and staff together" style={{ borderRadius: "1.3rem", width: "100%", height: 380, objectFit: "cover" }} />
           </Reveal>
           <Reveal style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+            <h2>Our Story – Core Support Care</h2>
             <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
-              We are an NDIS provider dedicated to offering a range of
-              services tailored to meet the diverse needs of our participants.
+              Every meaningful journey begins with a vision, and ours began with a passion for making a difference in people’s lives.
             </p>
             <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
-              Honesty and integrity are at the core of Core Support Care's
-              operations and values. We are committed to transparency and building
-              trust with every participant and their families.
+              Our journey in the care and disability support sector started many years ago, built on a shared vision, strong partnerships and a genuine commitment to helping people live with dignity, independence and choice.
             </p>
             <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
-              Our approach ensures that all interactions are genuine and respectful,
-              fostering a community of trust and reliability. Our commitment to
-              delighting our participants is unwavering.
+              With determination, experience, resilience and passion that inspired us from the beginning, Core Support Care was born.
             </p>
             <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
-              We strive to exceed expectations by providing service with a smile
-              and going the extra mile to ensure satisfaction, and we listen to
-              feedback to continuously improve our services.
+              We believe that everyone deserves the opportunity to live a meaningful life, make their own choices and reach their full potential, regardless of their abilities or circumstances.
+            </p>
+            <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
+              At Core Support Care, we are committed to providing compassionate, person-centred support that recognises every individual as unique. We work alongside participants, families and their support networks to understand their needs, respect their choices and develop support that reflects their personal goals and aspirations.
+            </p>
+            <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
+              Our services are designed to promote independence, build confidence, encourage participation and create opportunities for people to enjoy life on their own terms.
+            </p>
+            <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
+              We are more than just a support provider. We are a team driven by compassion, understanding and the belief that even the smallest support can make a meaningful difference.
+            </p>
+            <p style={{ color: "var(--ink-soft)", fontSize: "1.02rem" }}>
+              Our journey has taught us that setbacks do not define us; our determination to keep moving forward does.
             </p>
           </Reveal>
         </div>

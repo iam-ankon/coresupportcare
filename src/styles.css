@@ -851,3 +851,7 @@ html, body { overflow-x: hidden; }
   .cdc-info-panel { padding: 1.3rem 1.2rem; border-radius: 0 0 .8rem .8rem; }
 }
 @media (prefers-reduced-motion: reduce) { .cdc-info-panel { animation: none; } }
+
+/* About Us: photo beside Our Story, stacked on narrow screens */
+.cdc-story { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+@media (max-width: 800px) { .cdc-story { grid-template-columns: 1fr; gap: 2rem; } }
