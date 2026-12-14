@@ -330,9 +330,16 @@ export default function Home() {
             <span className="cdc-script">About Core</span>
             <h2 style={{ marginTop: ".4rem" }}>Not your typical NDIS provider</h2>
             <p style={{ color: "var(--ink-soft)", marginTop: "1.2rem", fontSize: "1.05rem" }}>
-              Core Support Care is an NDIS provider dedicated to offering
-              a range of services tailored to the diverse needs of our participants.
-              Honesty and integrity are at the core of everything we do.
+              We are an NDIS provider dedicated to offering a range of services tailored to meet the diverse needs of our participants.
+            </p>
+            <p style={{ color: "var(--ink-soft)", marginTop: "1rem", fontSize: "1.05rem" }}>
+              Honesty and integrity are at the core of Core Support Care's operations and values. We are committed to transparency and building trust with every participant and their families.
+            </p>
+            <p style={{ color: "var(--ink-soft)", marginTop: "1rem", fontSize: "1.05rem" }}>
+              Our approach ensures that all interactions are genuine and respectful, fostering a community of trust and reliability. Our commitment to delighting our participants is unwavering.
+            </p>
+            <p style={{ color: "var(--ink-soft)", marginTop: "1rem", fontSize: "1.05rem" }}>
+              We strive to exceed expectations by providing service with a smile and going the extra mile to ensure satisfaction, and we listen to feedback to continuously improve our services.
             </p>
             <div style={{ marginTop: "1.8rem" }}>
               <Link to="/about-us" className="cdc-btn cdc-btn-navy">Learn More <ArrowUpRight size={17} /></Link>
